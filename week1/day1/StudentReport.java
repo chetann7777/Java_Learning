@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class day1{
+public class StudentReport{
     public static void main(String[] args){
         System.out.println("Day-1 of learning Java.");
 
@@ -21,8 +21,8 @@ public class day1{
     int Total = DSA + Java + DBMS;
     System.out.println("Total Marks are " + Total);
 
-    double Average = Total / 3;
-    System.out.println("Average Marks is " +Average);
+    double Average = Total / 3.0;
+    System.out.println("Average Marks is " + Average);
 
     double Percentage = (Total / 300.0) * 100;
     System.out.println("Percentage obtained are " + Percentage);
